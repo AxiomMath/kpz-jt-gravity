@@ -1,0 +1,126 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Correspondence between open KPZ equation and JT gravity"
+  description: >-
+    A complete, unconditional Lean 4 formalization of the main results of Correspondence between
+    open KPZ equation and JT gravity: Robin SHE stationarity and entire Brownian numerators identified with
+    regularized Liouville boundary amplitudes and nested Barnes contour integrals; the finite-size
+    open-ASEP Askey–Wilson contour formula, resonant matrix extension, and four-part scaling
+    dictionary; the lifted open-ASEP transfer operator soft-edge limit to the JT Hamiltonian,
+    end-of-the-world brane wavefunctions, and all-parameter stationary ASEP convergence; exact
+    interval reparametrizations, suppressive length laws with all-orders small-length asymptotics,
+    augmented cutting/gluing rules, and constrained small-area variational rate 2π coth π; and
+    the exact bridge-conditioning and untilting construction of the Bauerschmidt–Losev–Wildemann
+    circle Schwarzian measure. This repository contains the substantive Lean development,
+    including its Challenge and Solution.
+  authors: ["Guillaume Remy"]
+  responsible_maintainers: ["Guillaume Remy"]
+  license: "Apache-2.0"
+  affiliations:
+    - name: "Guillaume Remy"
+      institution: "Axiom Math"
+
+repository:
+  role: "substantive-development"
+
+sources:
+  - title: "Correspondence between open KPZ equation and JT gravity"
+    authors:
+      - "Promit Ghosal"
+      - "Chihiro Matsui"
+      - "Masataka Watanabe"
+      - "Zongrui Yang"
+      - "Zhengye Zhou"
+    id: "https://arxiv.org/abs/2612.22774"
+    type: "paper"
+    relationship: "formalizes"
+    location: "Theorems 1.1–1.7, 4.2, 4.5, 4.8, 6.6, 7.3, 9.1, 9.3, 10.5, 10.8, 11.3, 12.1, and Supplement Theorem S7.4"
+    note: >-
+      The Lean formalization was developed at Axiom Math by Guillaume Remy using AxiomProver.
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+    note: "Pinned in lake-manifest.json (v4.36.0, rev fc4f59e577feb1a4956671bc04ac18aaaf8cd842)."
+  - id: "https://github.com/google-deepmind/formal-papers"
+    relationship: "builds-on"
+    note: >-
+      Pinned in lake-manifest.json (rev 73c76b4ba5589d4214cc55baeacc7d3984d29c86), providing
+      PaperLib (form operators, Donsker invariance, Askey–Wilson orthogonality, q-Gauss summation)
+      and its transitive dependency Tau Ceti (rev d91980bdc255e6e50506be147ad9bcb88eb9fcc0).
+
+classification:
+  arxiv: ["math.PR", "math-ph"]
+
+status:
+  scope: >-
+    All eight individual headline Challenge statements and the combined full-paper conjunction
+    KPZJT.paperFull are proved in Solution/KPZJTSolution.lean, with statements identical to the
+    Challenge and using only the standard axioms propext, Classical.choice, and Quot.sound. The
+    full default build passes for KPZJT, KPZJTChallenge, and KPZJTSolution. The sorry counts
+    below exclude the intentional Challenge placeholders.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+  main_results:
+    - declaration: "KPZJT.assemblyContinuum"
+      file: "Solution/KPZJTSolution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator.json"
+    - declaration: "KPZJT.assemblyFiniteContours"
+      file: "Solution/KPZJTSolution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator.json"
+    - declaration: "KPZJT.assemblyTransfer"
+      file: "Solution/KPZJTSolution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator.json"
+    - declaration: "KPZJT.assemblyInterval"
+      file: "Solution/KPZJTSolution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator.json"
+    - declaration: "KPZJT.assemblyCircle"
+      file: "Solution/KPZJTSolution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator.json"
+    - declaration: "KPZJT.amplitude"
+      file: "Solution/KPZJTSolution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator.json"
+    - declaration: "KPZJT.barnesContour"
+      file: "Solution/KPZJTSolution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator.json"
+    - declaration: "KPZJT.variational"
+      file: "Solution/KPZJTSolution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator.json"
+    - declaration: "KPZJT.paperFull"
+      file: "Solution/KPZJTSolution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator.json"
+
+automation:
+  methods:
+    - method: "agent"
+      framework: "AxiomProver"
+      tool_setup: >-
+        Guillaume Remy used AxiomProver at Axiom Math to develop the Lean 4 formalization.
+
+review:
+  status: "agent-reviewed"
+  notes: >-
+    The full default build, an axiom audit, and Lean's comparator (statements matched against the
+    Challenge, with full kernel replay of the exported environment) cover all Challenge theorems.
+    This does not establish line-by-line correspondence between the informal and formal proofs.

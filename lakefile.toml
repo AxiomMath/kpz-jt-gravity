@@ -1,0 +1,30 @@
+name = "KPZJT"
+version = "1.0.0"
+defaultTargets = ["KPZJT", "KPZJTChallenge", "KPZJTSolution"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+warningAsError = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[require]]
+name = "FormalPapers"
+git = "https://github.com/google-deepmind/formal-papers"
+rev = "73c76b4ba5589d4214cc55baeacc7d3984d29c86"
+
+[[lean_lib]]
+name = "KPZJT"
+globs = ["KPZJT", "KPZJT.+"]
+
+[[lean_lib]]
+name = "KPZJTChallenge"
+srcDir = "Challenge"
+
+[[lean_lib]]
+name = "KPZJTSolution"
+srcDir = "Solution"

@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: >-
+  If you use this Lean formalization, please cite the paper below.
+  The Lean formalization was developed at Axiom Math by Guillaume Remy using AxiomProver.
+title: "Lean formalization of Correspondence between open KPZ equation and JT gravity"
+type: software
+authors:
+  - family-names: "Remy"
+    given-names: "Guillaume"
+    affiliation: "Axiom Math"
+abstract: >-
+  Lean 4 formalization by AxiomProver of the correspondence between the stationary open
+  Kardar–Parisi–Zhang (KPZ) equation and Jackiw–Teitelboim (JT) gravity via Liouville quantum
+  mechanics: entire Brownian numerators and regularized Liouville boundary amplitudes,
+  nested Askey–Wilson and Barnes contour formulas and their four-part scaling dictionary,
+  the lifted open-ASEP transfer limit and end-of-the-world brane wavefunctions, all-parameter
+  stationary ASEP convergence, interval reparametrizations with exact length laws and small-area
+  variational asymptotics, and the exact bridge construction of the Bauerschmidt–Losev–Wildemann
+  circle Schwarzian measure.
+keywords:
+  - "open KPZ equation"
+  - "JT gravity"
+  - "Liouville quantum mechanics"
+  - "open ASEP"
+  - "Askey-Wilson polynomials"
+  - "Schwarzian field theory"
+  - "Lean 4"
+  - "formalized mathematics"
+repository-code: "https://github.com/AxiomMath/kpz-jt-gravity"
+url: "https://github.com/AxiomMath/kpz-jt-gravity"
+license: "Apache-2.0"
+version: "1.0.0"
+date-released: "2026-12-14"
+preferred-citation:
+  type: article
+  title: "Correspondence between open KPZ equation and JT gravity"
+  authors:
+    - family-names: "Ghosal"
+      given-names: "Promit"
+    - family-names: "Matsui"
+      given-names: "Chihiro"
+    - family-names: "Watanabe"
+      given-names: "Masataka"
+    - family-names: "Yang"
+      given-names: "Zongrui"
+    - family-names: "Zhou"
+      given-names: "Zhengye"
+  journal: "arXiv:2612.22774"
+  year: 2026
+  url: "https://arxiv.org/abs/2612.22774"

@@ -1,0 +1,21 @@
+{
+  "challenge_module": "KPZJTChallenge",
+  "solution_module": "KPZJTSolution",
+  "theorem_names": [
+    "KPZJT.assemblyContinuum",
+    "KPZJT.assemblyFiniteContours",
+    "KPZJT.assemblyTransfer",
+    "KPZJT.assemblyInterval",
+    "KPZJT.assemblyCircle",
+    "KPZJT.amplitude",
+    "KPZJT.barnesContour",
+    "KPZJT.variational",
+    "KPZJT.paperFull"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": false
+}

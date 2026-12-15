@@ -1,0 +1,25 @@
+Correspondence between open KPZ equation and JT gravity in Lean 4
+Copyright 2026 Axiom Math
+
+This repository is made available under the Apache License, Version 2.0 (see LICENSE).
+
+The file KPZJT/Proofs/SpectralQGamma.lean contains code adapted from
+PaperLib.Analysis.QCalculus.QGamma, and KPZJT/Proofs/GeometryRealBessel.lean follows the
+Basset–Macdonald representation proof in
+PaperLib.Analysis.SpecialFunctions.ModifiedBessel.SecondKind, from FormalPapers / PaperLib
+(https://github.com/google-deepmind/formal-papers, revision
+73c76b4ba5589d4214cc55baeacc7d3984d29c86), distributed under the Apache License, Version 2.0.
+
+The file KPZJT/Proofs/GeometryGaussianIntegration.lean contains a one-dimensional Gaussian
+integration-by-parts calculation adapted from
+CslibFrontier.Foundations.Probability.Gaussian.Stein in cslib-frontier
+(https://github.com/cslib-community/cslib-frontier, revision
+3edaa3ebf95cb6efbcf06b44c874b0aa74d90b6c), Copyright (c) 2026 Vincent Liew, distributed under
+the Apache License, Version 2.0.
+
+Mathlib (https://github.com/leanprover-community/mathlib4), FormalPapers / PaperLib
+(https://github.com/google-deepmind/formal-papers), and its transitive dependencies Tau Ceti
+(https://github.com/TauCetiProject/TauCeti, revision
+d91980bdc255e6e50506be147ad9bcb88eb9fcc0), cslib, and cslib-frontier are Copyright (c) their
+respective authors and distributed under the Apache License, Version 2.0. They are fetched as
+pinned Lake build dependencies rather than redistributed here.
